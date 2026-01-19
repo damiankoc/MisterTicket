@@ -1,0 +1,19 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #f6f7fb;
+  color: #111827;
+}
+
+.page {
+  padding: 16px;
+}
+.card {
+  border-radius: 12px;
+}
+.muted {
+  color: rgba(0,0,0,.6);
+}
